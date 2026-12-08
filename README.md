@@ -2,10 +2,10 @@
 
 ## Student and Project Information
 
-- Student name:
-- GitHub username:
-- Project title:
-- Application purpose:
+- Student name: Johnathon Pittman
+- GitHub username: jpittm31
+- Project title: ReFund
+- Application purpose: To assist users with tracking microtransactions and budgeting. 
 
 ## How to Run the Application
 
